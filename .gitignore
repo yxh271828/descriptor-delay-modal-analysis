@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+*.asv
+.venv/
+case_results/*.png
+case_results/*.pdf
+case_results/letter_figures/*.tiff
